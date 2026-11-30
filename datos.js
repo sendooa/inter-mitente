@@ -75,8 +75,16 @@ const PARTIDOS = [
     cartel: "instagram/j6-cartel.jpg",
     imagen: "instagram/j6-resultado.jpg",
   },
-  // De la J7 en adelante la liga solo ha confirmado el día: falta hora y campo.
-  { jornada: 7,  local: true,  rival: "Fc Farsantes",        escudo: "farsantes.jpg",          fecha: "Sáb. 28/11/2026" },
+  {
+    jornada: 7, local: true, rival: "Fc Farsantes", escudo: "farsantes.jpg",
+    fecha: "Sáb. 28/11/2026", hora: "16:30", campo: "San Jorge",
+    goles: { nosotros: 3, rival: 2 },
+    goleadores: [],
+    mvp: "",
+    cartel: "instagram/j7-cartel.jpg",
+    imagen: "instagram/j7-resultado.jpg",
+  },
+  // De la J8 en adelante la liga solo ha confirmado el día: falta hora y campo.
   { jornada: 8,  local: false, rival: "La Patata Mekanika",  escudo: "la patata mekanika.png", fecha: "Sáb. 12/12/2026" },
   { jornada: 9,  local: true,  rival: "Rba",                 escudo: "rba.jpg",                fecha: "Sáb. 09/01/2027" },
   { jornada: 10, local: false, rival: "Palmeras Kt",         escudo: "palmeras.png",           fecha: "Sáb. 16/01/2027" },
@@ -103,16 +111,16 @@ const REDES = {
 // Ponlos en el mismo orden que la clasificación oficial: si dos equipos
 // empatan en todo, se respeta el orden en que están aquí.
 // Mientras todos tengan pj: 0, la web dice que la clasificación llegará pronto.
-// Actualizada el 24/11/2026 (jornada 6 de la liga).
+// Actualizada el 30/11/2026: Inter y Farsantes con la J7; el resto, como tras la J6.
 const CLASIFICACION = [
   { equipo: "Euskoreading F.C",    pj: 6, g: 5, e: 0, p: 1, gf: 21, gc: 13 },
   { equipo: "Elefutbol Fc",        pj: 5, g: 3, e: 1, p: 1, gf: 23, gc: 13 },
   { equipo: "San Roke F.T.",       pj: 6, g: 3, e: 1, p: 2, gf: 17, gc: 13 },
   { equipo: "Blackburn Reventaos", pj: 5, g: 3, e: 0, p: 2, gf: 18, gc: 11 },
   { equipo: "Palmeras Kt",         pj: 4, g: 3, e: 0, p: 1, gf: 10, gc: 6 },
-  { equipo: "Inter Mitente",       pj: 5, g: 3, e: 0, p: 2, gf: 12, gc: 14 },
+  { equipo: "Inter Mitente",       pj: 6, g: 4, e: 0, p: 2, gf: 15, gc: 16 },
   { equipo: "Rba",                 pj: 4, g: 2, e: 0, p: 2, gf: 7,  gc: 9 },
-  { equipo: "Fc Farsantes",        pj: 6, g: 1, e: 2, p: 3, gf: 24, gc: 19 },
+  { equipo: "Fc Farsantes",        pj: 7, g: 1, e: 2, p: 4, gf: 26, gc: 22 },
   { equipo: "La Patata Mekanika",  pj: 5, g: 1, e: 1, p: 3, gf: 9,  gc: 15 },
   { equipo: "Eternos Repelega 94", pj: 4, g: 1, e: 1, p: 2, gf: 12, gc: 19 },
   { equipo: "Kaldotarrak Fkt",     pj: 6, g: 0, e: 0, p: 6, gf: 6,  gc: 27 },
