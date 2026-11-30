@@ -80,7 +80,7 @@ const PARTIDOS = [
     fecha: "Sáb. 28/11/2026", hora: "16:30", campo: "San Jorge",
     goles: { nosotros: 3, rival: 2 },
     goleadores: ["Josu Postigo", "Arkaitz Ferreira", "Ander Guerrero"],
-    mvp: "",
+    mvp: "Ander Bolado",
     cartel: "instagram/j7-cartel.jpg",
     imagen: "instagram/j7-resultado.jpg",
   },
