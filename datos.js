@@ -84,8 +84,12 @@ const PARTIDOS = [
     cartel: "instagram/j7-cartel.jpg",
     imagen: "instagram/j7-resultado.jpg",
   },
-  // De la J8 en adelante la liga solo ha confirmado el día: falta hora y campo.
-  { jornada: 8,  local: false, rival: "La Patata Mekanika",  escudo: "la patata mekanika.png", fecha: "Sáb. 12/12/2026" },
+  {
+    jornada: 8, local: false, rival: "La Patata Mekanika", escudo: "la patata mekanika.png",
+    fecha: "Sáb. 12/12/2026", hora: "15:30", campo: "San Jorge",
+    cartel: "instagram/j8-cartel.jpg",
+  },
+  // De la J9 en adelante la liga solo ha confirmado el día: falta hora y campo.
   { jornada: 9,  local: true,  rival: "Rba",                 escudo: "rba.jpg",                fecha: "Sáb. 09/01/2027" },
   { jornada: 10, local: false, rival: "Palmeras Kt",         escudo: "palmeras.png",           fecha: "Sáb. 16/01/2027" },
   { jornada: 11, local: true,  rival: "Eternos Repelega 94", escudo: "eternos repelega 94.png", fecha: "Sáb. 23/01/2027" },
