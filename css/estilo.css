@@ -300,3 +300,11 @@ dialog .cerrar{position:absolute;right:8px;top:8px;z-index:2;width:46px;height:4
 body[data-v=temporada] .instalar{display:none}
 @media(max-width:760px){.instalar{right:12px;bottom:calc(76px + var(--aba))}}
 .aviso{padding:20vh 20px;color:#fff;font-size:22px;text-align:center}
+
+/* foto de equipo: a lo ancho, con el título sobre el césped */
+.equipo{position:relative;background:var(--negro)}
+.equipo button{display:block;width:100%;padding:0}.equipo img{width:100%}
+.equipo button::after{content:"";position:absolute;inset:auto 0 0;height:32%;background:linear-gradient(#0b0b0f00,#0b0b0fd9);pointer-events:none}
+.equipo .caja{position:absolute;inset:auto 0 0;padding-bottom:clamp(18px,2.6vw,44px);pointer-events:none}
+.equipo h2{font-size:clamp(40px,5.4vw,92px)}
+@media(max-width:760px){.equipo button::after{display:none}.equipo .caja{position:static;padding-block:22px 34px}.equipo h2{font-size:44px}}

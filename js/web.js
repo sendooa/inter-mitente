@@ -179,7 +179,7 @@ const ficha = $('ficha');
 document.addEventListener('click', e => {
   const f = e.target.closest('[data-foto]'), j = e.target.closest('[data-jug]');
   const v = e.target.closest('[data-video]');
-  if (f) { const u = esc(encodeURI(f.dataset.foto)); ficha.innerHTML = `<button class="cerrar" aria-label="Cerrar">×</button><img src="${u}" width="1080" height="1080" alt="Imagen del partido publicada en Instagram"><a class="boton oro" href="${u}" download>Descargar</a>`; ficha.showModal(); }
+  if (f) { const u = esc(encodeURI(f.dataset.foto)); ficha.innerHTML = `<button class="cerrar" aria-label="Cerrar">×</button><img src="${u}" width="1080" height="1080" alt="${esc(f.querySelector('img')?.alt || 'Imagen del partido publicada en Instagram')}"><a class="boton oro" href="${u}" download>Descargar</a>`; ficha.showModal(); }
   else if (v) { e.preventDefault(); ficha.innerHTML = `<button class="cerrar" aria-label="Cerrar">×</button><iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.video}?autoplay=1" title="Vídeo del gol" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; ficha.showModal(); }
   else if (j) vestir(+j.dataset.jug);
   else if (e.target.closest('.cerrar') || e.target === ficha || e.target === vest) e.target.closest('dialog').close();
