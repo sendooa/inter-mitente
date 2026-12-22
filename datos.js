@@ -151,22 +151,51 @@ const MEJORES_GOLES = [
 ];
 
 // PLANTILLA (partidos jugados y goles de cada jugador)
+// espalda = lo que pone en su camiseta. Si no se pone, sale el apellido.
 const JUGADORES = [
-  { dorsal: 13, nombre: "Ander López",        posicion: "Portero",        partidos: 7, goles: 0 },
-  { dorsal: 2,  nombre: "Josu Postigo",       posicion: "Defensa",        partidos: 6, goles: 2 },
-  { dorsal: 3,  nombre: "Ander Bolado",       posicion: "Defensa",        partidos: 5, goles: 0 },
-  { dorsal: 4,  nombre: "Gorka Ramos",        posicion: "Defensa",        partidos: 4, goles: 0 },
-  { dorsal: 10, nombre: "Ander Guerrero",     posicion: "Defensa",        partidos: 6, goles: 1 },
-  { dorsal: 32, nombre: "Josu Elorrieta",     posicion: "Defensa",        partidos: 5, goles: 2 },
-  { dorsal: 6,  nombre: "Arkaitz Ferreira",   posicion: "Ala",            partidos: 6, goles: 1 },
-  { dorsal: 14, nombre: "Samuel Sagarna",     posicion: "Ala",            partidos: 5, goles: 1 },
-  { dorsal: 22, nombre: "Ander Tena",         posicion: "Ala",            partidos: 4, goles: 0 },
-  { dorsal: 11, nombre: "Oier Tena",          posicion: "Centrocampista", partidos: 2, goles: 1 },
-  { dorsal: 8,  nombre: "Borja Arroita",      posicion: "Centrocampista", partidos: 3, goles: 3 },
-  { dorsal: 30, nombre: "Diego Sánchez",      posicion: "Centrocampista", partidos: 4, goles: 0 },
-  { dorsal: 1,  nombre: "Mario Elvira",       posicion: "Centrocampista", partidos: 5, goles: 2 },
-  { dorsal: 71, nombre: "Sandro Martin",      posicion: "Centrocampista", partidos: 6, goles: 1 },
-  { dorsal: 80, nombre: "Sendoa Guerrero",    posicion: "Centrocampista", partidos: 5, goles: 1 },
-  { dorsal: 17, nombre: "Jon Xabier Beltran", posicion: "Delantero",      partidos: 7, goles: 1 },
-  { dorsal: 99, nombre: "Alex Gonzalo",       posicion: "Delantero",      partidos: 4, goles: 1 },
+  { dorsal: 13, nombre: "Ander López",        posicion: "Portero",        partidos: 7, goles: 0, espalda: "Ander" },
+  { dorsal: 2,  nombre: "Josu Postigo",       posicion: "Defensa",        partidos: 6, goles: 2, espalda: "Josu" },
+  { dorsal: 3,  nombre: "Ander Bolado",       posicion: "Defensa",        partidos: 5, goles: 0, espalda: "Bolado" },
+  { dorsal: 4,  nombre: "Gorka Ramos",        posicion: "Defensa",        partidos: 4, goles: 0, espalda: "Gorka" },
+  { dorsal: 10, nombre: "Ander Guerrero",     posicion: "Defensa",        partidos: 6, goles: 1, espalda: "Guerre" },
+  { dorsal: 32, nombre: "Josu Elorrieta",     posicion: "Defensa",        partidos: 5, goles: 2, espalda: "Josu Elorri" },
+  { dorsal: 6,  nombre: "Arkaitz Ferreira",   posicion: "Ala",            partidos: 6, goles: 1, espalda: "Ferre" },
+  { dorsal: 14, nombre: "Samuel Sagarna",     posicion: "Ala",            partidos: 5, goles: 1, espalda: "Samu" },
+  { dorsal: 22, nombre: "Ander Tena",         posicion: "Ala",            partidos: 4, goles: 0, espalda: "Tena" },
+  { dorsal: 11, nombre: "Oier Tena",          posicion: "Centrocampista", partidos: 2, goles: 1, espalda: "Oier" },
+  { dorsal: 8,  nombre: "Borja Arroita",      posicion: "Centrocampista", partidos: 3, goles: 3, espalda: "Borja" },
+  { dorsal: 30, nombre: "Diego Sánchez",      posicion: "Centrocampista", partidos: 4, goles: 0, espalda: "Diego" },
+  { dorsal: "01", nombre: "Mario Elvira",       posicion: "Centrocampista", partidos: 5, goles: 2, espalda: "Mario" },
+  { dorsal: 71, nombre: "Sandro Martin",      posicion: "Centrocampista", partidos: 6, goles: 1, espalda: "Sandro" },
+  { dorsal: 80, nombre: "Sendoa Guerrero",    posicion: "Centrocampista", partidos: 5, goles: 1, espalda: "Guerre Jr" },
+  { dorsal: 17, nombre: "Jon Xabier Beltran", posicion: "Delantero",      partidos: 7, goles: 1, espalda: "Jonxa" },
+  { dorsal: 99, nombre: "Alex Gonzalo",       posicion: "Delantero",      partidos: 4, goles: 1, espalda: "Alex" },
 ];
+
+// COLOR DE CADA RIVAL — el fondo que lleva en la web (y oscuro: true si el
+// texto tiene que ir en negro encima). Si falta un equipo, sale en azul.
+const COLORES = {
+  "San Roke F.T.": { fondo: "#17357d" },
+  "Elefutbol Fc": { fondo: "#e9e9e6", oscuro: true },
+  "Euskoreading F.C": { fondo: "#0b7a3b" },
+  "Blackburn Reventaos": { fondo: "#a81c2c" },
+  "Kaldotarrak Fkt": { fondo: "#1c6f9f" },
+  "Fc Farsantes": { fondo: "#04152f" },
+  "La Patata Mekanika": { fondo: "#dcc9a0", oscuro: true },
+  "Rba": { fondo: "#e9e9e6", oscuro: true },
+  "Palmeras Kt": { fondo: "#1d6b3a" },
+  "Eternos Repelega 94": { fondo: "#6d1420" },
+};
+
+// LA TABLA JORNADA A JORNADA — para la animación de "La temporada".
+// Después de cada jornada, añade una línea con los equipos de primero a último
+// y sus puntos. Si se te olvida no pasa nada: la última jornada siempre se coge
+// de CLASIFICACION; lo único es que en la animación faltaría esa parada.
+const TABLAS = {
+  3: [["Blackburn Reventaos", 9], ["Rba", 6], ["Palmeras Kt", 6], ["Fc Farsantes", 3], ["Elefutbol Fc", 3], ["Inter Mitente", 3], ["La Patata Mekanika", 3], ["Euskoreading F.C", 3], ["San Roke F.T.", 3], ["Eternos Repelega 94", 3], ["Kaldotarrak Fkt", 0]],
+  4: [["Blackburn Reventaos", 9], ["Palmeras Kt", 9], ["Euskoreading F.C", 9], ["Elefutbol Fc", 6], ["Rba", 6], ["Fc Farsantes", 4], ["La Patata Mekanika", 4], ["San Roke F.T.", 4], ["Eternos Repelega 94", 4], ["Inter Mitente", 3], ["Kaldotarrak Fkt", 0]],
+  5: [["Euskoreading F.C", 12], ["Elefutbol Fc", 9], ["Blackburn Reventaos", 9], ["Palmeras Kt", 9], ["San Roke F.T.", 7], ["Rba", 6], ["Inter Mitente", 6], ["Fc Farsantes", 4], ["La Patata Mekanika", 4], ["Eternos Repelega 94", 4], ["Kaldotarrak Fkt", 0]],
+  6: [["Euskoreading F.C", 15], ["Elefutbol Fc", 10], ["San Roke F.T.", 10], ["Blackburn Reventaos", 9], ["Palmeras Kt", 9], ["Inter Mitente", 9], ["Rba", 6], ["Fc Farsantes", 5], ["La Patata Mekanika", 4], ["Eternos Repelega 94", 4], ["Kaldotarrak Fkt", 0]],
+  7: [["Euskoreading F.C", 16], ["Elefutbol Fc", 13], ["Blackburn Reventaos", 12], ["Inter Mitente", 12], ["San Roke F.T.", 11], ["Palmeras Kt", 10], ["Rba", 7], ["Fc Farsantes", 5], ["Eternos Repelega 94", 4], ["La Patata Mekanika", 4], ["Kaldotarrak Fkt", 0]],
+  8: [["Euskoreading F.C", 19], ["Elefutbol Fc", 16], ["Blackburn Reventaos", 15], ["San Roke F.T.", 14], ["Inter Mitente", 13], ["Palmeras Kt", 10], ["Rba", 7], ["Fc Farsantes", 5], ["La Patata Mekanika", 5], ["Eternos Repelega 94", 4], ["Kaldotarrak Fkt", 0]],
+};
